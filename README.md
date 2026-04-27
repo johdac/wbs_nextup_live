@@ -6,7 +6,7 @@ A full‑stack TypeScript app for managing and browsing live music events, which
 
 - `web/` — React 19 + TypeScript + Vite UI
 - `api/` — Express (TypeScript, ES Modules) API server (MongoDB via Mongoose)
-- `auth/` — separate Express/TS service for authentication (if used in your deployment)
+- `auth/` — separate Express/TS service for authentication
 - `bruno/` — Bruno API collection (API testing)
 
 ## Tech stack
