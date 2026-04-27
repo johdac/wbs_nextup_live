@@ -133,7 +133,3 @@ There is a `bruno/` directory for Bruno collections. Install Bruno and open the 
 
 - Configure `WEB_URL` in the API to match your deployed frontend origin.
 - Provide production environment variables for database, JWT secrets, and any AWS S3 credentials/settings used for uploads.
-
-## License
-
-Add your license here (e.g. MIT) or remove this section if not applicable.
